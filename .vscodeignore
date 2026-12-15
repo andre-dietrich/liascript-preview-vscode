@@ -5,8 +5,10 @@ src/**
 .yarnrc
 vsc-extension-quickstart.md
 **/tsconfig.json
-**/.eslintrc.json
+**/eslint.config.mjs
 **/*.map
 **/*.ts
 preview.gif
 .github
+.remember/**
+CLAUDE.md

@@ -186,7 +186,7 @@ async function startPreview(
           .then(() =>
             vscode.commands.executeCommand(
               'simpleBrowser.show',
-              `http://localhost:${PORT}/liascript/index.html?http://localhost:${PORT}/${file}`,
+              `http://localhost:${PORT}/view?http://localhost:${PORT}/${file}`,
               {
                 viewColumn: vscode.ViewColumn.Two,
                 preserveFocus: true,
@@ -205,7 +205,7 @@ async function startPreview(
           )
       } else {
         open(
-          `http://localhost:${PORT}/liascript/index.html?http://localhost:${PORT}/${file}`
+          `http://localhost:${PORT}/view?http://localhost:${PORT}/${file}`
         )
       }
     } else {
